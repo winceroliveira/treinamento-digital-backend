@@ -1,0 +1,6 @@
+@CorporateRPG_HostAddress = http://localhost:5189
+
+GET {{CorporateRPG_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
